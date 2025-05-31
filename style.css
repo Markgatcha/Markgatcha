@@ -1,0 +1,94 @@
+/* Basic styling */
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+header, main, footer {
+    padding: 20px;
+}
+
+header {
+    background-color: #f0f0f0;
+    border-bottom: 1px solid #ccc;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+main {
+    min-height: calc(100vh - 180px); /* Adjust based on header/footer height */
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    border-top: 1px solid #000;
+}
+
+button {
+    padding: 10px 15px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Theme variables */
+:root {
+    --background-color-light: #ffffff;
+    --text-color-light: #333333;
+    --header-bg-light: #f0f0f0;
+    --header-text-light: #000000;
+    --button-bg-light: #e0e0e0;
+    --button-text-light: #000000;
+
+    --background-color-dark: #333333;
+    --text-color-dark: #ffffff;
+    --header-bg-dark: #222222;
+    --header-text-dark: #ffffff;
+    --button-bg-dark: #555555;
+    --button-text-dark: #ffffff;
+}
+
+/* Default Light Theme */
+body {
+    background-color: var(--background-color-light);
+    color: var(--text-color-light);
+}
+
+header {
+    background-color: var(--header-bg-light);
+    color: var(--header-text-light);
+}
+
+header button {
+    background-color: var(--button-bg-light);
+    color: var(--button-text-light);
+    border: 1px solid var(--text-color-light);
+}
+
+/* Dark Theme */
+body.dark-theme {
+    background-color: var(--background-color-dark);
+    color: var(--text-color-dark);
+}
+
+body.dark-theme header {
+    background-color: var(--header-bg-dark);
+    color: var(--header-text-dark);
+    border-bottom: 1px solid #555;
+}
+
+body.dark-theme footer {
+    background-color: #222;
+    border-top: 1px solid #555;
+}
+
+body.dark-theme header button {
+    background-color: var(--button-bg-dark);
+    color: var(--button-text-dark);
+    border: 1px solid var(--text-color-dark);
+}
