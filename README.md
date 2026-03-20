@@ -1,8 +1,8 @@
 - 👋 Hi, I’m @Markgatcha
-- 👀 I’m interested in gaming
-- 🌱 I’m currently learning roblox
-- 💞️ I’m looking to collaborate on brawl Stars 
-- 📫 How to reach me via Gmail at markiegatcha@gmail.com 
+- 👀 I’m interested in gaming, AI, Technology, Buisness Intelligence, Statistics.
+- 🌱 I’m currently learning C++, Java, Lua, and Python
+
+  
 
 
 <!---
